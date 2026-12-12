@@ -1,4 +1,4 @@
-# any-read — Antigravity 像素风黑洞破屏启动动画
+# antigravity-pixel-splash — Antigravity 像素风黑洞破屏启动动画
 
 一个为 Windows 平台 Antigravity 桌面端打造的第三方像素风全屏启动动画启动器，基于 .NET 9 WPF 纯代码绘制，零外部图片与视频资源，支持 60–180Hz 零每帧分配流畅渲染。
 

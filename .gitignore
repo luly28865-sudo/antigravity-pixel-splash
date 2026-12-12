@@ -1,0 +1,19 @@
+# Build outputs and caches
+bin/
+obj/
+dist/
+out/
+
+# Local IDE and machine-specific files
+.vs/
+.vscode/
+*.user
+*.suo
+*.log
+NuGet.Config
+Assets/antigravity-logo.png
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
